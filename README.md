@@ -2,6 +2,10 @@
 
 [Neighbours from Hell on Gogo’s Ports](https://gogo-fogo.github.io/gogos-ports/?port=neighbours)
 
+[![Watch Neighbours from Hell running on a New 3DS XL](https://i.ytimg.com/vi/M2wVoIMbH0w/maxresdefault.jpg)](https://youtu.be/M2wVoIMbH0w)
+
+[Watch the handheld footage on YouTube](https://youtu.be/M2wVoIMbH0w)
+
 Woody sneaks through his neighbour’s house and sets up pranks for a TV show. On the 3DS, I use the Circle Pad to walk him through the rooms and the lower screen for his inventory and the episode timer. Holding L or R lets you look around without walking Woody into the next room.
 
 | The microwave prank | The episode result |
