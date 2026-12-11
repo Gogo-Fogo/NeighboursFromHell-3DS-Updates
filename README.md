@@ -2,7 +2,10 @@
 
 I’m porting Neighbours from Hell to New Nintendo 3DS XL. The first episode, The First Trick, cleared with all four pranks and a 97% rating in one Azahar run. I reopened the save and confirmed TV Afternoon was still unlocked. **No public build yet.**
 
-[![Watch Neighbours from Hell running on a New 3DS XL](https://i.ytimg.com/vi/M2wVoIMbH0w/maxresdefault.jpg)](https://youtu.be/M2wVoIMbH0w)
+https://github.com/user-attachments/assets/75040782-4087-46f0-83ac-9717cb94b798
+
+[Watch on YouTube](https://youtu.be/M2wVoIMbH0w)
+
 
 ## Controls and room data
 
