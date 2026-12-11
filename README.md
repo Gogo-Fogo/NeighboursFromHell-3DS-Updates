@@ -12,6 +12,13 @@ Move Woody with the Circle Pad and use the lower screen for his inventory and th
 
 Testing on the XL exposed door transitions where Woody disappeared for too long. I’m working through TV Afternoon next, including the laxative beer and bathroom pranks.
 
+## Design notes
+
+- **A native runtime instead of x86 emulation.** The PC game draws every frame in x86 software at 800×600. Translating it would run that pixel pipeline on an 804 MHz ARM11 and still need a downscale and a Miles audio shim. A native ARM runtime replays the original rooms from converted Steam data instead, drawn on the GPU with citro2d.
+- **Art sized for the top screen.** The converter scales the original artwork by 0.4 into 16-bit texture atlases. The viewer reports each atlas’s linear-memory cost, so every room is checked against the memory budget.
+- **One job per screen.** The room stays on top. The neighbour, timer, score and inventory move to the touchscreen. During a prank reaction, the top screen cuts to the neighbour and the episode clock pauses.
+- **Doors you can tap.** Each door’s artwork defines its touch area, and paired hotspots decide where Woody walks to and where he comes out.
+
 ## Azahar screenshots
 
 | The microwave prank | The episode result |
